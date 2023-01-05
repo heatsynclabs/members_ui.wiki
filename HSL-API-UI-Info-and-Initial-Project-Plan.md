@@ -1,4 +1,4 @@
-# **API**
+# API
 
 Rails based project is currently in use, but not pragmatic to update it.
 
@@ -37,7 +37,7 @@ Node based API - 100% complete minus the doors.
         * Not supported: profile info, need more update and creation requests
         * 
 
-# **UI **
+# UI
 
 Existing UI is rails based generating server side rendering, but is very out of date.
 
@@ -50,7 +50,7 @@ Missing: link certification with user, deleting
 
 Need to get new UI running, so we can compare the functionality to the existing members app 
 
-# **CI/CD**
+# CI/CD
 
 There might be an update needed to get Postgress working on CI - must support HTTPS now, which might require updates 
 
@@ -58,7 +58,7 @@ If coverage level is reduced as part of a PR, then the build will be failed.
 
 We should use GHA for this
 
-**ON prem vs in cloud**
+# ON prem vs in cloud
 
 Current plan is to keep our functionality on prem, with the eventual plan to move it to cloud
 
@@ -69,7 +69,7 @@ Features desired:
 * Red tag system
 * Inventory system (tool share)
 
-# **Action Items: **
+# Action Items: 
 
 
 
